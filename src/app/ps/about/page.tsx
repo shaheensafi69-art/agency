@@ -129,6 +129,11 @@ const getTeam = (lang: string) => [
     name: lang === 'en' ? "Shirin Gol Ahmadi" : "شیرین گل احمدی", 
     role: lang === 'fa' ? "مدیر شرکت و متخصص هوش مصنوعی" : lang === 'ps' ? "د شرکت مدیره او د مصنوعي ځیرکتیا متخصصه" : "Company Manager & AI Lead", 
     image: "/team/shirin.jpeg" 
+  },
+  { 
+    name: lang === 'en' ? "Faisal Salem" : "فیصل سالم", 
+    role: lang === 'fa' ? "رئیس امور حقوقی و مشاور حقوقی" : lang === 'ps' ? "د حقوقي چارو رئیس او حقوقي سلاکار" : "Head of Legal Affairs & Legal Counsel", 
+    image: "/team/faisal-salem.webp" 
   }
 ];
 
@@ -202,7 +207,7 @@ export default function AboutPage() {
           </div>
 
           {/* چیدمان ۴ ستونه برای ۴ نفر */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center relative z-10">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 text-center relative z-10">
             {team.map((member, idx) => (
               <div key={idx} className="space-y-4 group cursor-default">
                 {/* باکس تصویر با افکت سه‌بعدی و حاشیه نئونی در حالت هاور */}

@@ -112,6 +112,11 @@ const getTeam = (lang: string) => [
     name: lang === 'ur' ? "شیرین گل احمدی" : "Shirin Gol Ahmadi", 
     role: lang === 'ur' ? "کمپنی مینیجر اور اے آئی لیڈ" : "Company Manager & AI Lead", 
     image: "/team/shirin.jpeg" 
+  },
+  { 
+    name: lang === 'ur' ? "فیصل سالم" : "Faisal Salem", 
+    role: lang === 'ur' ? "سربراہ قانونی امور اور قانونی مشیر" : "Head of Legal Affairs & Legal Counsel", 
+    image: "/team/faisal-salem.webp" 
   }
 ];
 
@@ -185,7 +190,7 @@ export default function AboutPage() {
           </div>
 
           {/* ٹیم کا لے آؤٹ */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center relative z-10">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 text-center relative z-10">
             {team.map((member, idx) => (
               <div key={idx} className="space-y-4 group cursor-default">
                 <div className="w-24 h-24 sm:w-28 sm:h-28 mx-auto relative rounded-full border-2 border-zinc-700 group-hover:border-emerald-500 p-1 transition-all duration-300 shadow-lg group-hover:shadow-[0_0_25px_rgba(16,185,129,0.4)] group-hover:scale-105">

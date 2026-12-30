@@ -90,7 +90,8 @@ const team = [
   { name: "Shaheen Safi", role: "Founder, CEO & Chief Architect", image: "/team/shaheen.jpeg" },
   { name: "Mujtaba Rahmani", role: "Chief Operating Officer (COO)", image: "/team/mujtaba.jpeg" },
   { name: "Sahel Salem", role: "European Relations Director", image: "/team/sahel.jpeg" },
-  { name: "Shirin Gol Ahmadi", role: "Company Manager & AI Lead", image: "/team/shirin.jpeg" }
+  { name: "Shirin Gol Ahmadi", role: "Company Manager & AI Lead", image: "/team/shirin.jpeg" },
+  { name: "Faisal Salem", role: "Head of Legal Affairs & Legal Counsel", image: "/team/faisal-salem.webp" }
 ];
 
 export default function AboutPage() {
@@ -160,8 +161,8 @@ export default function AboutPage() {
             <p className="text-zinc-400">Led by industry experts in fintech, development, and international relations.</p>
           </div>
 
-          {/* چیدمان ۴ ستونه برای ۴ نفر */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          {/* چیدمان ریسپانسیو برای ۵ عضو */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 text-center">
             {team.map((member, idx) => (
               <div key={idx} className="space-y-4 group cursor-default">
                 {/* باکس تصویر با افکت سه‌بعدی و حاشیه نئونی در حالت هاور */}
